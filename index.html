@@ -1,90 +1,149 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tandem Studio</title>
-  <meta name="description" content="Tandem Studio is a family studio where a kid and a grown-up build things together.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --paper: #F3EFE6;
-      --ink: #141412;
-      --lamplight: #F2B630;
-      --pond: #1F6E66;
-      --card: #EAE4D7;
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; }
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Inter Tight", system-ui, sans-serif;
-      font-size: 1.0625rem;
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    main {
-      flex: 1;
-      width: 100%;
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: 18vh 1.25rem 3rem;
-    }
-    .mark {
-      font-family: "Inter Tight", system-ui, sans-serif;
-      font-weight: 500;
-      font-size: 1.5rem;
-      letter-spacing: 0.02em;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      margin-bottom: 2.5rem;
-    }
-    .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
-    .dot.ink { background: var(--ink); }
-    .dot.lamp { background: var(--lamplight); }
-    h1 {
-      font-family: "Instrument Serif", Georgia, serif;
-      font-weight: 400;
-      font-size: clamp(2.75rem, 8vw, 4.5rem);
-      line-height: 1.05;
-      margin: 0 0 1.5rem;
-    }
-    h1 em { font-style: italic; }
-    p { margin: 0 0 1rem; }
-    a { color: var(--pond); text-underline-offset: 0.2em; }
-    .soon {
-      margin-top: 2.5rem;
-      padding: 1.25rem 1.5rem;
-      background: var(--card);
-      border-radius: 0.75rem;
-    }
-    .soon p:last-child { margin-bottom: 0; }
-    footer {
-      max-width: 40rem;
-      width: 100%;
-      margin: 0 auto;
-      padding: 1.5rem 1.25rem 2.5rem;
-      font-size: 0.875rem;
-      opacity: 0.7;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tandem Studio</title>
+<meta name="description" content="Tandem Studio is a dad and his son from the Baltimore area, building things together with AI: a game called Quackers, free lessons, and free Family Build Nights.">
+<meta name="theme-color" content="#F3EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11110F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tandem Studio: a kid and a grown-up, building together">
+<meta property="og:description" content="A family studio from the Baltimore area. We make a game, free lessons on building with AI, and free Family Build Nights.">
+<meta property="og:url" content="https://tandemstudio.org/">
+<meta property="og:image" content="https://tandemstudio.org/build-nights/media/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tandemstudio.org/">
+<link rel="icon" href="/brand/pair-icon-tile.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/pair-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/brand/pair-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <main>
-    <div class="mark" aria-label="Tandem Studio logo">{<span class="dot ink"></span><span class="dot lamp"></span>}</div>
-    <h1>Building things, <em>together</em>.</h1>
-    <p>Tandem Studio is a small family studio. Tanner and his son Mitchell make games, lessons and evenings where a kid and a grown-up build side by side.</p>
-    <p>Our first game is <a href="https://quackersgame.com">Quackers</a>, which Mitchell designs.</p>
-    <div class="soon">
-      <p><strong>This site is just getting started.</strong> Family Build Nights and The Engine Room will have their own pages here soon.</p>
-    </div>
-  </main>
-  <footer>Tandem Studio · Baltimore area</footer>
+
+<header class="top" id="top-bar">
+<div class="wrap">
+<a class="mark" href="/" aria-label="Tandem Studio home"><img class="m-light" src="/brand/pair-mark-ink.svg" width="34" height="26" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="34" height="26" alt=""><b>Tandem Studio</b></a>
+<nav class="nav" aria-label="Main">
+<a href="https://quackersgame.com">Quackers</a>
+<a href="/build-nights/">Build Nights</a>
+<a href="/engine-room/">The Engine Room</a>
+<a href="#about">About</a>
+</nav>
+<a class="pill" href="#contact">Say hello</a>
+</div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+<div class="wrap grid">
+<div class="copy">
+<p class="label rv">A family studio &middot; Baltimore area</p>
+<h1 id="h1" class="rv d1">A kid and a grown&#8209;up, building <em>together.</em></h1>
+<p class="lede rv d2">Tandem Studio is Tanner and his son Mitchell. We build things side by side with AI as a helper: a game, free lessons, and free evenings where other families can do the same.</p>
+<div class="ctas rv d3">
+<a class="pill solid" href="#work">See what we make <span aria-hidden="true">&rarr;</span></a>
+<a class="pill" href="https://quackersgame.com">Play Quackers</a>
+</div>
+</div>
+<figure class="hero-media rv d2">
+<div class="frame"><img src="/build-nights/media/photo-together.jpg" width="1080" height="1350" alt="Mitchell and his dad lean in together over the laptop, a bowl of popcorn on the table"></div>
+<figcaption><span>At the kitchen table</span><span>Where it started</span></figcaption>
+</figure>
+</div>
+</section>
+
+<div class="say">
+<div class="wrap">
+<blockquote class="rv">It started at a kitchen table. Now we&rsquo;re pulling up more chairs.</blockquote>
+</div>
+</div>
+
+<section id="work" aria-labelledby="work-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>01</span><span class="label">What we make</span></div>
+<div class="title rv d1"><h2 id="work-h">One game, two ways to <em>join in.</em></h2></div>
+</div>
+<div class="rooms">
+<a class="room rv" href="https://quackersgame.com">
+<div class="pic"><img src="/build-nights/media/what-is-quackers-poster.jpg" alt="A scene from Quackers" loading="lazy" decoding="async"></div>
+<div class="body"><span class="badge live">Live, free to play</span><h3>Quackers</h3><p>Mitchell&rsquo;s game. He dreams up the worlds and characters, and we build them together. Twelve worlds, more than 100 hidden ducks.</p><span class="go">Play at quackersgame.com <span aria-hidden="true">&rarr;</span></span></div>
+</a>
+<a class="room rv d1" href="/build-nights/">
+<div class="pic"><img src="/build-nights/media/poster-first-play.jpg" alt="Mitchell and his dad at the table, playing a new world for the first time" loading="lazy" decoding="async"></div>
+<div class="body"><span class="badge">Coming</span><h3>Family Build Nights</h3><p>Free evenings where a kid drives and a grown-up co-pilots. Bring a laptop or tablet if you have one; we&rsquo;ll have loaners when we can.</p><span class="go">A Tandem Studio program <span aria-hidden="true">&rarr;</span></span></div>
+</a>
+<a class="room rv d2" href="/engine-room/">
+<div class="pic"><img src="/build-nights/media/learning-sql-poster.jpg" style="object-position:center 12%" alt="Mitchell learning SQL, with the query on screen" loading="lazy" decoding="async"></div>
+<div class="body"><span class="badge">Coming</span><h3>The Engine Room</h3><p>Online lessons on building with AI, taken from real features in Quackers. A free starter set that stays free forever.</p><span class="go">See what&rsquo;s coming <span aria-hidden="true">&rarr;</span></span></div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="dark" id="pair" aria-labelledby="pair-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>02</span><span class="label">How we work</span></div>
+<div class="title rv d1"><h2 id="pair-h">The kid drives. The grown&#8209;up <em>co&#8209;pilots.</em></h2><p class="lede">Our mark is two dots inside code braces: a big one and a little one, working on the same thing.</p></div>
+</div>
+<div class="pair">
+<img class="logo rv" src="/brand/pair-mark-cream-for-dark.svg" width="336" height="256" alt="The Tandem Studio mark: a large cream dot and a small yellow dot inside curly code braces">
+<div class="tags">
+<div class="tag-card rv d1"><div class="who-dot"><i style="width:14px;height:14px;background:var(--accent)"></i><span class="label">The kid</span></div><h3>Driver</h3><p>Has the idea, makes the choices, and keeps their hands on the keyboard.</p></div>
+<div class="tag-card rv d2"><div class="who-dot"><i style="width:20px;height:20px;background:var(--night-text)"></i><span class="label">The grown-up</span></div><h3>Co-pilot</h3><p>Reads along, asks good questions, and keeps things safe. No coding background needed.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>03</span><span class="label">About us</span></div>
+<div class="title rv d1"><h2 id="about-h">A dad, a son, and a lot of <em>ducks.</em></h2></div>
+</div>
+<div class="two">
+<p class="big-copy rv">Mitchell is 10. He dreamed up a game about finding hidden ducks, and we&rsquo;ve been building it together ever since.</p>
+<div class="rv d1">
+<p>Tanner has spent about 25 years in data and analytics and is a lead consultant at Cooptimize. He is not a professional game developer. He learned to build Quackers alongside Mitchell, with AI as a helper.</p>
+<p>We don&rsquo;t think we have AI figured out. We&rsquo;re a family learning in the open, and we want other families to have the same chance to build something together. Our programs are free.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="con-h">
+<div class="wrap">
+<p class="label rv">Get in touch</p>
+<h2 id="con-h" class="big rv d1">Pull up <em>a chair.</em></h2>
+<p class="free rv d2">Want to come to a build night, host one, or hear when the lessons open? Tell us on the <a class="inline" href="/build-nights/#contact">Build Nights page</a>, or write to us.</p>
+<!-- PLACEHOLDER (contact email): hello@tandemstudio.org is not confirmed yet. -->
+<a class="mailto rv d2" href="mailto:hello@tandemstudio.org">hello@tandemstudio.org</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<span>Tandem Studio &middot; A family studio from the Baltimore area</span>
+<nav aria-label="More">
+<a href="https://quackersgame.com">Quackers</a>
+<a href="/build-nights/">Family Build Nights</a>
+<a href="/engine-room/">The Engine Room</a>
+<a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://www.tiktok.com/@quackersgame" target="_blank" rel="noopener noreferrer">TikTok</a>
+</nav>
+</div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
