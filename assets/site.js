@@ -9,3 +9,15 @@
     els.forEach(function(el){ io.observe(el); });
   } else { els.forEach(function(el){ el.classList.add('in'); }); }
 })();
+/* Hero loop: play when visible, skip for reduced motion or data saver. */
+(function(){
+  var hv = document.getElementById('heroVid');
+  if (!hv) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var save = navigator.connection && navigator.connection.saveData;
+  if (reduce || save) return;
+  hv.preload = 'auto';
+  var tryPlay = function(){ var p = hv.play(); if (p && p.catch) p.catch(function(){}); };
+  tryPlay();
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting ? tryPlay() : hv.pause(); }); }).observe(hv);
+})();

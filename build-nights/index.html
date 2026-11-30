@@ -208,11 +208,18 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 .who a{font-size:.9rem;font-weight:500;color:var(--ink);text-decoration:none}
 .who a:hover{text-decoration:underline;text-underline-offset:3px}
 
-footer{padding:36px 0 calc(44px + env(safe-area-inset-bottom));font-size:.85rem;color:var(--muted);border-top:1px solid var(--line-2)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
-footer nav{display:flex;flex-wrap:wrap;gap:20px}
-footer a{color:var(--muted);text-decoration:none}
-footer a:hover{color:var(--ink)}
+/* Footer */
+.foot{background:var(--night);color:var(--night-muted);padding:0 0 calc(40px + env(safe-area-inset-bottom));font-size:.86rem}
+.foot .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;padding-top:40px;border-top:1px solid var(--night-line)}
+@media (min-width:800px){.foot .grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}.foot .lock{grid-column:1/6}.foot .col:nth-of-type(2){grid-column:7/9}.foot .col:nth-of-type(3){grid-column:9/11}.foot .col:nth-of-type(4){grid-column:11/13}}
+.foot .lock img{height:40px;width:auto}
+.foot .lock p{margin:16px 0 0;max-width:26em}
+.foot h4{margin:0 0 12px;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--night-text)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{color:var(--night-muted);text-decoration:none}
+.foot a:hover{color:var(--night-text)}
+.foot .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;font-size:.78rem}
+
 
 .js .rv{opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
@@ -226,6 +233,7 @@ footer a:hover{color:var(--ink)}
 <div class="wrap">
 <a class="mark" href="#top"><img class="m-light" src="/brand/pair-mark-ink.svg" width="34" height="26" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="34" height="26" alt=""><span><b>Family Build Nights</b><small>a Tandem Studio program</small></span></a>
 <nav class="nav" aria-label="On this page">
+<a href="/">Tandem Studio</a>
 <a href="#story">Story</a>
 <a href="#films">Films</a>
 <a href="#program">Program</a>
@@ -427,15 +435,15 @@ footer a:hover{color:var(--ink)}
 
 </main>
 
-<footer>
+<footer class="foot">
 <div class="wrap">
-<span>Family Build Nights, a <a href="/">Tandem Studio</a> program. Free and volunteer-led.</span>
-<nav aria-label="More">
-<a href="/">Tandem Studio</a>
-<a href="/engine-room/">The Engine Room</a>
-<a href="https://quackersgame.com">Play Quackers</a>
-<a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a>
-</nav>
+<div class="grid">
+<div class="lock"><img src="/brand/tandem-studio-horizontal-cream-for-dark.png" width="206" height="40" alt="Tandem Studio"><p>A family studio from the Baltimore area. It started at a kitchen table. Now we&rsquo;re pulling up more chairs.</p></div>
+<div class="col"><h4>Work</h4><ul><li><a href="https://quackersgame.com">Quackers</a></li><li><a href="/engine-room/">The Engine Room</a></li><li><a href="/build-nights/">Family Build Nights</a></li></ul></div>
+<div class="col"><h4>Studio</h4><ul><li><a href="/#about">About</a></li><li><a href="/#how">How we work</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+<div class="col"><h4>Follow</h4><ul><li><a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.tiktok.com/@quackersgame" target="_blank" rel="noopener noreferrer">TikTok</a></li></ul></div>
+</div>
+<div class="base"><span>&copy; 2026 Tandem Studio</span><span>tandemstudio.org</span></div>
 </div>
 </footer>
 
