@@ -1,6 +1,6 @@
 # Tandem Studio
 
-Tandem Studio is a small family studio run by Tanner and his three kids, Mitchell, Keith and Violet, from the Baltimore area. We make things together: a game called [Quackers](https://quackersgame.com), lessons on building with AI (The Engine Room), and Family Build Nights, free evenings where a kid drives and a grown-up co-pilots.
+Tandem Studio is a small family studio run by Tanner and his three kids, Mitchell, Keith and Violet, from the Baltimore area. We make things together: games like [Quackers](https://quackersgame.com) and [Par Noir](https://parnoir.club), lessons on building with AI (The Engine Room), and Family Build Nights, free evenings where a kid drives and a grown-up co-pilots.
 
 This repository hosts the studio website, **tandemstudio.org**, through GitHub Pages. The site is plain HTML, CSS and a little JavaScript served from the root of the `main` branch. There is no build step: edit a file, merge to `main`, and it publishes.
 
