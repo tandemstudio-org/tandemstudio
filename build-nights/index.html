@@ -200,13 +200,15 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 .contact .free{margin-top:24px;color:var(--muted);max-width:36em}
 .contact .mailto{display:inline-block;margin-top:20px;font-family:var(--serif);font-size:clamp(1.35rem,3.2vw,2.2rem);color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .contact .mailto:hover{border-color:var(--accent)}
-.who{display:grid;grid-template-columns:minmax(0,1fr);margin-top:clamp(48px,7vw,80px);border-top:1px solid var(--line)}
-@media (min-width:800px){.who{grid-template-columns:repeat(3,minmax(0,1fr))}.who > *+*{border-left:1px solid var(--line);padding-left:28px}}
-.who > *{padding:24px 28px 28px 0;display:flex;flex-direction:column;gap:8px}
-@media (max-width:799px){.who > *{border-bottom:1px solid var(--line);padding-right:0}}
-.who p{color:var(--muted);font-size:.95rem;flex:1;margin:0}
-.who a{font-size:.9rem;font-weight:500;color:var(--ink);text-decoration:none}
-.who a:hover{text-decoration:underline;text-underline-offset:3px}
+.paths{margin:clamp(48px,7vw,80px) 0 0;padding:0;list-style:none;border-top:1px solid var(--line);max-width:760px}
+.paths li{border-bottom:1px solid var(--line)}
+.path{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 20px;padding:22px 4px;text-decoration:none;color:inherit}
+.path .k{grid-column:1;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.path .t{grid-column:1;font-family:var(--serif);font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.05;color:var(--ink)}
+.path .s{grid-column:1;color:var(--muted);font-size:.95rem;line-height:1.45}
+.path .go{grid-column:2;grid-row:1 / span 3;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);color:var(--ink);font-size:1.15rem;transition:background .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease),color .25s}
+.path:hover .go,.path:focus-visible .go{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:translateX(4px)}
+.path:hover .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--accent)}
 
 /* Footer */
 .foot{background:var(--night);color:var(--night-muted);padding:0 0 calc(40px + env(safe-area-inset-bottom));font-size:.86rem}
@@ -297,7 +299,7 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 <div class="wrap">
 <div class="head">
 <div class="idx rv"><span>02</span><span class="label">Films</span></div>
-<div class="title rv d1"><h2 id="films-h">In his <em>own words.</em></h2><p class="lede">Real build sessions. No scripts.</p></div>
+<div class="title rv d1"><h2 id="films-h">In his <em>own words.</em></h2><p class="lede">Real moments from our build sessions, plus one animated explainer.</p></div>
 </div>
 <div class="reelrow" role="list">
 <button class="film rv" role="listitem" data-src="media/film-idea.mp4" data-title="Where the idea came from"><div class="thumb"><img src="media/poster-idea.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:42</span></div><h3>Where the idea came from</h3></button>
@@ -396,7 +398,7 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 <div class="split rev">
 <ol class="status rv">
 <li class="done"><span class="tag">Done</span><span><b>The game</b><span class="d">Live and free at <a class="inline" href="https://quackersgame.com">quackersgame.com</a>: twelve worlds, 100+ ducks</span></span></li>
-<li class="done"><span class="tag">Done</span><span><b>The films</b><span class="d">On Instagram at <a class="inline" href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">@quackersgame</a></span></span></li>
+<li class="done"><span class="tag">Underway</span><span><b>The films</b><span class="d">Seven made and <a class="inline" href="#films">playable above</a>, now rolling out on Instagram at <a class="inline" href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">@quackersgame</a></span></span></li>
 <li class="done"><span class="tag">Underway</span><span><b>The first lessons</b><span class="d">Written from real build sessions</span></span></li>
 <li><span class="tag">Next</span><span><b>The Engine Room opens</b><span class="d">Free, with a video each</span></span></li>
 <li><span class="tag">Next</span><span><b>First build nights</b><span class="d">With libraries in the Baltimore area</span></span></li>
@@ -425,11 +427,11 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 <!-- PLACEHOLDER (contact email): hello@tandemstudio.org is not confirmed yet. -->
 <p class="label rv d2" style="margin-top:40px">Or write to us</p>
 <a class="mailto rv d2" href="mailto:hello@tandemstudio.org?subject=Family%20Build%20Nights">hello@tandemstudio.org</a>
-<div class="who">
-<div class="rv"><h3>Libraries</h3><p>Host a build night. We bring the plan and guides, you bring the room.</p><a href="mailto:hello@tandemstudio.org?subject=Hosting%20a%20Family%20Build%20Night">Talk about hosting &rarr;</a></div>
-<div class="rv d1"><h3>Families</h3><p>Hear when build nights and lessons are ready.</p><a href="mailto:hello@tandemstudio.org?subject=Count%20us%20in%20for%20Family%20Build%20Nights">Keep me posted &rarr;</a></div>
-<div class="rv d2"><h3>Funders</h3><p>Learn more about the program and where it's headed.</p><a href="mailto:hello@tandemstudio.org?subject=Supporting%20Family%20Build%20Nights">Start a conversation &rarr;</a></div>
-</div>
+<ul class="paths" aria-label="Ways to get involved">
+<li class="rv"><a class="path" href="mailto:hello@tandemstudio.org?subject=Hosting%20a%20Family%20Build%20Night"><span class="k">Libraries</span><span class="t">Host a build night</span><span class="s">We bring the plan and guides. You bring the room.</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+<li class="rv d1"><a class="path" href="#contact"><span class="k">Families</span><span class="t">Keep me posted</span><span class="s">Use the form above to hear when build nights and lessons are ready.</span><span class="go" aria-hidden="true">&uarr;</span></a></li>
+<li class="rv d2"><a class="path" href="mailto:hello@tandemstudio.org?subject=Supporting%20Family%20Build%20Nights"><span class="k">Funders</span><span class="t">Start a conversation</span><span class="s">Learn about the program and where it's headed.</span><span class="go" aria-hidden="true">&rarr;</span></a></li>
+</ul>
 </div>
 </section>
 
@@ -439,7 +441,7 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 <div class="wrap">
 <div class="grid">
 <div class="lock"><img src="/brand/tandem-studio-horizontal-cream-for-dark.png" width="206" height="40" alt="Tandem Studio"><p>A family studio from the Baltimore area. It started at a kitchen table. Now we&rsquo;re pulling up more chairs.</p></div>
-<div class="col"><h4>Work</h4><ul><li><a href="https://quackersgame.com">Quackers</a></li><li><a href="/engine-room/">The Engine Room</a></li><li><a href="/build-nights/">Family Build Nights</a></li></ul></div>
+<div class="col"><h4>Work</h4><ul><li><a href="https://quackersgame.com">Quackers</a></li><li><a href="/#sparkle-palace">Sparkle Palace</a></li><li><a href="/engine-room/">The Engine Room</a></li><li><a href="/build-nights/">Family Build Nights</a></li></ul></div>
 <div class="col"><h4>Studio</h4><ul><li><a href="/#about">About</a></li><li><a href="/#how">How we work</a></li><li><a href="/#contact">Contact</a></li></ul></div>
 <div class="col"><h4>Follow</h4><ul><li><a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.tiktok.com/@quackersgame" target="_blank" rel="noopener noreferrer">TikTok</a></li></ul></div>
 </div>

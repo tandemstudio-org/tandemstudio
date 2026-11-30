@@ -137,6 +137,10 @@ section{padding:clamp(88px,11vw,160px) 0}
 .textlink .arr{transition:transform .25s var(--ease)}
 .textlink:hover .arr{transform:translateX(4px)}
 
+.poster-card{display:grid;place-items:center;text-align:center;padding:24px}
+.poster-card span{font-family:var(--serif);font-size:clamp(2.6rem,5vw,4.6rem);line-height:.95;letter-spacing:-.02em;color:#141412}
+.poster-card span::after{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--accent);margin:22px auto 0}
+
 /* Together / solo */
 .ways{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--night-line)}
 @media (min-width:800px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.ways > *+*{border-left:1px solid var(--night-line);padding-left:clamp(28px,4vw,56px)}}
