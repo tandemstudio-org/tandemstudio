@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tandem Studio</title>
+  <meta name="description" content="Tandem Studio is a family studio where a kid and a grown-up build things together.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F3EFE6;
+      --ink: #141412;
+      --lamplight: #F2B630;
+      --pond: #1F6E66;
+      --card: #EAE4D7;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Inter Tight", system-ui, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 18vh 1.25rem 3rem;
+    }
+    .mark {
+      font-family: "Inter Tight", system-ui, sans-serif;
+      font-weight: 500;
+      font-size: 1.5rem;
+      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-bottom: 2.5rem;
+    }
+    .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+    .dot.ink { background: var(--ink); }
+    .dot.lamp { background: var(--lamplight); }
+    h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.75rem, 8vw, 4.5rem);
+      line-height: 1.05;
+      margin: 0 0 1.5rem;
+    }
+    h1 em { font-style: italic; }
+    p { margin: 0 0 1rem; }
+    a { color: var(--pond); text-underline-offset: 0.2em; }
+    .soon {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.5rem;
+      background: var(--card);
+      border-radius: 0.75rem;
+    }
+    .soon p:last-child { margin-bottom: 0; }
+    footer {
+      max-width: 40rem;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      font-size: 0.875rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-label="Tandem Studio logo">{<span class="dot ink"></span><span class="dot lamp"></span>}</div>
+    <h1>Building things, <em>together</em>.</h1>
+    <p>Tandem Studio is a small family studio. Tanner and his son Mitchell make games, lessons and evenings where a kid and a grown-up build side by side.</p>
+    <p>Our first game is <a href="https://quackersgame.com">Quackers</a>, which Mitchell designs.</p>
+    <div class="soon">
+      <p><strong>This site is just getting started.</strong> Family Build Nights and The Engine Room will have their own pages here soon.</p>
+    </div>
+  </main>
+  <footer>Tandem Studio · Baltimore area</footer>
+</body>
+</html>
