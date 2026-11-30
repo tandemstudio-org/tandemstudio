@@ -1,0 +1,18 @@
+/* Interest form. Uses the page's color tokens (--ink, --muted, --line, --accent, --card, --paper). */
+.interest{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;max-width:720px;margin-top:28px}
+@media (min-width:700px){.interest{grid-template-columns:repeat(2,minmax(0,1fr))}.interest .full{grid-column:1/-1}}
+.interest label,.interest legend{display:block;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.interest label span,.interest legend span{font-weight:400;text-transform:none;letter-spacing:0}
+.interest input[type=text],.interest input[type=email],.interest select{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:1rem;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;appearance:none}
+.interest select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+.interest input:focus,.interest select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.interest fieldset{border:0;margin:0;padding:0}
+.interest .checks{display:flex;flex-wrap:wrap;gap:10px 24px}
+.interest .checks label{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink);margin:0;cursor:pointer}
+.interest .checks input{width:20px;height:20px;accent-color:var(--ink);margin:0}
+.interest .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.interest .actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.interest .privacy{font-size:.88rem;color:var(--muted);max-width:44em;margin:0}
+.interest .form-status{font-size:.95rem;color:var(--ink);margin:0}
+.interest .form-status a{color:inherit}
+.interest.sent .form-status{font-family:var(--serif,Georgia,serif);font-size:1.35rem}

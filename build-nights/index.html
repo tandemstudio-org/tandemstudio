@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Build Nights</title>
+<meta name="description" content="Family Build Nights, a Tandem Studio program: free evenings where a kid and a grown-up learn to build with AI together. From the dad and son behind the game Quackers.">
+<meta name="theme-color" content="#F3EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11110F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Family Build Nights: kids and grown-ups learning to build with AI, together">
+<meta property="og:description" content="Free lessons and build nights where a grown-up and a kid build a piece of a real game together, with AI as a helper.">
+<meta property="og:url" content="https://tandemstudio.org/build-nights/">
+<meta property="og:image" content="https://tandemstudio.org/build-nights/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tandemstudio.org/build-nights/">
+<link rel="icon" href="/brand/pair-icon-tile.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/pair-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/brand/pair-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="media/hero-poster.jpg">
+<link rel="stylesheet" href="/assets/form.css">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --paper:#F3EFE6; --paper-2:#EAE4D7; --card:#FBF9F4; --ink:#141412; --text:#2A2925; --muted:#6E6A61;
+  --line:rgba(20,20,18,.14); --line-2:rgba(20,20,18,.08);
+  --accent:#F2B630; --accent-ink:#141412; --teal:#2E8C83;
+  --night:#121210; --night-text:#EDE8DC; --night-muted:#A29D90; --night-line:rgba(237,232,220,.16);
+  --serif:"Instrument Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --max:1240px; --gut:clamp(16px,4vw,48px); --ease:cubic-bezier(.2,.7,.1,1);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --paper:#11110F; --paper-2:#191916; --card:#1C1C19; --ink:#F1ECE0; --text:#D9D4C8; --muted:#9C978A;
+  --line:rgba(241,236,224,.16); --line-2:rgba(241,236,224,.08); --teal:#6CC4BB;
+  --night:#0A0A09; --night-text:#F1ECE0; --night-muted:#9C978A; --night-line:rgba(241,236,224,.14);
+  color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video,svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+::selection{background:var(--accent);color:var(--accent-ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{margin:0;color:var(--ink);font-weight:400;text-wrap:balance}
+h1,h2{font-family:var(--serif);letter-spacing:-.015em;line-height:.98}
+h1{font-size:clamp(3rem,7.4vw,6.4rem)}
+h2{font-size:clamp(2.3rem,5.2vw,4.2rem)}
+h3{font-family:var(--serif);font-size:1.6rem;line-height:1.08}
+h1 em,h2 em{font-style:italic}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+.label{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.5;max-width:30em}
+.muted{color:var(--muted)}
+
+/* Header */
+.top{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s var(--ease),border-color .3s var(--ease);border-bottom:1px solid transparent}
+.top.scrolled{background:color-mix(in srgb,var(--paper) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-color:var(--line-2)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.mark img{width:auto;height:26px}
+.mark .m-dark{display:none}
+@media (prefers-color-scheme: dark){.mark .m-light{display:none}.mark .m-dark{display:block}}
+.mark small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.04em;color:var(--muted);margin-top:-2px}
+.mark b{font-family:var(--serif);font-weight:400;font-size:1.32rem}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{font-size:.88rem;text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:500;font-size:.92rem;text-decoration:none;border-radius:999px;padding:0 20px;min-height:44px;border:1px solid var(--ink);color:var(--ink);background:transparent;transition:background .25s var(--ease),color .25s var(--ease);cursor:pointer}
+.pill:hover{background:var(--ink);color:var(--paper)}
+.pill.solid{background:var(--ink);color:var(--paper)}
+.pill.solid:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.top .pill{min-height:38px;padding:0 16px;font-size:.85rem}
+@media (max-width:900px){.nav{display:none}.top .pill{margin-left:auto}}
+
+/* Hero */
+.hero{padding:128px 0 72px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media (min-width:980px){.hero .grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end}}
+.hero h1 .accent{position:relative;white-space:nowrap}
+.hero h1 .accent::after{content:"";position:absolute;left:.02em;right:.02em;bottom:.04em;height:.09em;background:var(--accent);border-radius:2px;transform-origin:left}
+.js .hero h1 .accent::after{transform:scaleX(0);animation:draw 1s .9s var(--ease) forwards}
+@keyframes draw{to{transform:scaleX(1)}}
+.hero .copy{display:flex;flex-direction:column;gap:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-media{margin:0}
+.hero-media .frame{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--paper-2)}
+.hero-media video{width:100%;height:100%;object-fit:cover}
+.hero-media figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px;font-size:.8rem;color:var(--muted)}
+.rec{display:inline-flex;align-items:center;gap:8px}
+.rec::before{content:"";width:7px;height:7px;border-radius:50%;background:#E0483A;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0;list-style:none;font-size:.9rem;color:var(--muted)}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* Sections */
+section{padding:clamp(80px,10vw,136px) 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:clamp(36px,5vw,60px)}
+@media (min-width:900px){.head{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}}
+.idx{display:flex;gap:14px;align-items:baseline;padding-top:14px;border-top:1px solid var(--line)}
+.idx span:first-child{font-family:var(--serif);font-size:1.15rem;color:var(--ink)}
+.head .title{padding-top:14px;border-top:1px solid var(--line)}
+.head .title p{margin-top:18px}
+@media (max-width:899px){.head .title{border-top:0;padding-top:0}}
+.dark{background:var(--night);color:var(--night-text)}
+.dark h2,.dark h3,.dark .idx span:first-child{color:var(--night-text)}
+.dark .label,.dark .muted,.dark .title p{color:var(--night-muted)}
+.dark .idx,.dark .head .title{border-color:var(--night-line)}
+
+/* Quote band */
+.say{padding:clamp(64px,9vw,112px) 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.say blockquote{margin:0;max-width:20ch;font-family:var(--serif);font-size:clamp(2.2rem,5.6vw,4.8rem);line-height:1.02;letter-spacing:-.015em;color:var(--ink)}
+.say blockquote::before{content:"\201C";color:var(--accent)}
+.say blockquote::after{content:"\201D";color:var(--accent)}
+.say .by{margin-top:24px;display:flex;gap:14px;align-items:center;font-size:.9rem;color:var(--muted)}
+.say .by::before{content:"";width:36px;height:1px;background:var(--muted)}
+
+/* Visual frames */
+.viz{position:relative;width:100%}
+.viz svg{width:100%;height:auto;overflow:visible}
+.viz text{font-family:var(--sans)}
+.viz .serif{font-family:var(--serif)}
+.split{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center}
+@media (min-width:900px){.split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}.split.rev{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.split.rev > :first-child{order:2}}
+.note{font-size:.85rem;color:var(--muted);margin-top:14px}
+.dark .note{color:var(--night-muted)}
+
+/* Story */
+.story-copy{display:grid;grid-template-columns:minmax(0,1fr);gap:24px 64px;margin-top:clamp(40px,5vw,64px)}
+@media (min-width:900px){.story-copy{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.story-copy .big{font-family:var(--serif);font-size:clamp(1.45rem,2.3vw,1.9rem);line-height:1.28;color:var(--ink)}
+.story-copy blockquote{margin:0;padding-left:20px;border-left:2px solid var(--accent);font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.35;color:var(--ink)}
+.story-copy .sig{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:.85rem;color:var(--muted)}
+
+/* Films */
+.reelrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gut) 8px;margin:0 calc(-1 * var(--gut));scrollbar-width:thin;scrollbar-color:var(--night-line) transparent;scroll-padding-inline:var(--gut)}
+@media (min-width:1100px){.reelrow{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:0;padding:0;row-gap:40px}}
+.film{all:unset;scroll-snap-align:start;display:block;box-sizing:border-box;cursor:pointer;color:inherit;min-width:0}
+.film:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:4px}
+.film .thumb{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:4px;background:#222}
+.film .thumb img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.film:hover .thumb img{transform:scale(1.045)}
+.film .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55))}
+.film .play{position:absolute;left:14px;bottom:14px;z-index:1;display:flex;align-items:center;gap:10px;font-size:.8rem;font-weight:500;color:#fff}
+.film .play i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);transition:background .25s}
+.film:hover .play i{background:var(--accent);border-color:var(--accent)}
+.film h3{margin-top:12px;font-size:1.35rem}
+
+dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;color:#fff}
+dialog.lb::backdrop{background:rgba(8,8,7,.92)}
+.lb .stage{height:100%;display:grid;place-items:center;padding:64px 16px 24px}
+.lb video{max-height:calc(100dvh - 120px);max-width:100%;aspect-ratio:9/16;border-radius:4px;background:#000}
+.lb .cap{position:absolute;left:16px;right:72px;top:20px;font-family:var(--serif);font-size:1.25rem;margin:0}
+.lb .x{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font-size:1.4rem;cursor:pointer}
+
+/* Program */
+.offer{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:clamp(40px,5vw,64px)}
+@media (min-width:800px){.offer{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.offer article{background:var(--card);border:1px solid var(--line-2);border-radius:4px;padding:clamp(26px,3.5vw,40px)}
+.offer h3{font-size:clamp(1.9rem,3vw,2.5rem);margin:10px 0 12px}
+.offer p{color:var(--muted)}
+.offer ul{list-style:none;margin:18px 0 0;padding:0}
+.offer li{padding:9px 0;border-top:1px solid var(--line-2);font-size:.95rem;display:flex;gap:12px}
+.offer li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:.62em}
+
+/* Rules */
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);counter-reset:r;border-top:1px solid var(--night-line)}
+@media (min-width:700px){.rules{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+@media (min-width:1100px){.rules{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rules li{counter-increment:r;display:grid;grid-template-columns:40px minmax(0,1fr);padding:20px 0;border-bottom:1px solid var(--night-line);font-size:1.05rem;line-height:1.4}
+.rules li::before{content:counter(r,decimal-leading-zero);font-family:var(--serif);color:var(--accent)}
+
+/* Progress */
+.status{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.status li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.status .tag{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px}
+.status .tag::before{content:"";width:8px;height:8px;border-radius:50%;border:1px solid var(--muted)}
+.status li.done .tag{color:var(--ink)}
+.status li.done .tag::before{background:var(--accent);border-color:var(--accent)}
+.status b{font-family:var(--serif);font-weight:400;font-size:1.35rem;color:var(--ink)}
+.status span.d{color:var(--muted);font-size:.92rem;margin-left:8px}
+@media (max-width:560px){.status li{grid-template-columns:minmax(0,1fr);gap:4px}.status span.d{display:block;margin:0}}
+.progress figure{margin:0}
+.progress img{width:100%;height:auto;border-radius:3px}
+.inline{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* Contact */
+.contact{background:var(--paper-2)}
+.contact .big{font-family:var(--serif);font-size:clamp(3rem,9vw,8rem);line-height:.92;letter-spacing:-.02em;color:var(--ink);margin:16px 0 0}
+.contact .free{margin-top:24px;color:var(--muted);max-width:36em}
+.contact .mailto{display:inline-block;margin-top:20px;font-family:var(--serif);font-size:clamp(1.35rem,3.2vw,2.2rem);color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.contact .mailto:hover{border-color:var(--accent)}
+.who{display:grid;grid-template-columns:minmax(0,1fr);margin-top:clamp(48px,7vw,80px);border-top:1px solid var(--line)}
+@media (min-width:800px){.who{grid-template-columns:repeat(3,minmax(0,1fr))}.who > *+*{border-left:1px solid var(--line);padding-left:28px}}
+.who > *{padding:24px 28px 28px 0;display:flex;flex-direction:column;gap:8px}
+@media (max-width:799px){.who > *{border-bottom:1px solid var(--line);padding-right:0}}
+.who p{color:var(--muted);font-size:.95rem;flex:1;margin:0}
+.who a{font-size:.9rem;font-weight:500;color:var(--ink);text-decoration:none}
+.who a:hover{text-decoration:underline;text-underline-offset:3px}
+
+footer{padding:36px 0 calc(44px + env(safe-area-inset-bottom));font-size:.85rem;color:var(--muted);border-top:1px solid var(--line-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
+@media (prefers-reduced-motion: reduce){.js .rv{opacity:1;transform:none;transition:none}.js .hero h1 .accent::after{animation:none;transform:none}.rec::before{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top-bar">
+<div class="wrap">
+<a class="mark" href="#top"><img class="m-light" src="/brand/pair-mark-ink.svg" width="34" height="26" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="34" height="26" alt=""><span><b>Family Build Nights</b><small>a Tandem Studio program</small></span></a>
+<nav class="nav" aria-label="On this page">
+<a href="#story">Story</a>
+<a href="#films">Films</a>
+<a href="#program">Program</a>
+<a href="#vision">Vision</a>
+</nav>
+<a class="pill" href="#contact">Count us in</a>
+</div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+<div class="wrap grid">
+<div class="copy">
+<p class="label rv">A Tandem Studio program &middot; Free &middot; Baltimore area</p>
+<h1 id="h1" class="rv d1">Kids and grown&#8209;ups learning to <em class="accent">build with AI</em>, <em>together.</em></h1>
+<p class="lede rv d2">A dad and his son built a real game with AI. Now we're teaching other families to do the same, for free.</p>
+<div class="ctas rv d3">
+<a class="pill solid" href="#contact">Count us in <span aria-hidden="true">&rarr;</span></a>
+<a class="pill" href="#films">Watch the films</a>
+</div>
+<ul class="facts rv d3" aria-label="At a glance">
+<li>Free for every family</li>
+<li>No coding needed</li>
+<li>A grown-up and a kid, side by side</li>
+</ul>
+</div>
+<figure class="hero-media rv d2">
+<div class="frame">
+<video id="heroVid" muted loop playsinline preload="none" poster="media/hero-poster.jpg" aria-label="Mitchell and his dad lean in toward the laptop, playing a new world of their game for the first time">
+<source src="media/hero-loop.mp4" type="video/mp4">
+</video>
+</div>
+<figcaption><span class="rec">Real footage</span><span>First playtest of a new world</span></figcaption>
+</figure>
+</div>
+</section>
+
+<div class="say">
+<div class="wrap">
+<blockquote class="rv">I get to build stuff and learn with you, my dad.</blockquote>
+<p class="by rv d1">Mitchell, age 10</p>
+</div>
+</div>
+
+<section id="story" aria-labelledby="story-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>01</span><span class="label">Our story</span></div>
+<div class="title rv d1"><h2 id="story-h">From a bag of rubber ducks to <em>a real game.</em></h2></div>
+</div>
+<div class="viz rv" id="journey" role="img" aria-label="The journey: a bag of rubber ducks, Mitchell's idea, built together with AI, a live game with twelve worlds, and next, free lessons for every family."></div>
+<div class="story-copy">
+<p class="big rv">Mitchell dreams up the worlds and characters. His dad, who spent 25 years in IT and data analytics but had never made a game, learned to build them with him using AI.</p>
+<blockquote class="rv d1">My father taught me real skills in high school, and they landed me my first job. Now I get to do the same for Mitchell, and help other parents do it too.<span class="sig">Tanner, Mitchell's dad</span></blockquote>
+</div>
+</div>
+</section>
+
+<section class="dark" id="films" aria-labelledby="films-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>02</span><span class="label">Films</span></div>
+<div class="title rv d1"><h2 id="films-h">In his <em>own words.</em></h2><p class="lede">Real build sessions. No scripts.</p></div>
+</div>
+<div class="reelrow" role="list">
+<button class="film rv" role="listitem" data-src="media/film-idea.mp4" data-title="Where the idea came from"><div class="thumb"><img src="media/poster-idea.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:42</span></div><h3>Where the idea came from</h3></button>
+<button class="film rv d1" role="listitem" data-src="media/film-with-dad.mp4" data-title="Making a game with Dad"><div class="thumb"><img src="media/poster-with-dad.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:20</span></div><h3>Making a game with Dad</h3></button>
+<button class="film rv d2" role="listitem" data-src="media/learning-sql.mp4" data-title="Learning SQL together"><div class="thumb"><img src="media/learning-sql-poster.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>1:03</span></div><h3>Learning SQL together</h3></button>
+<button class="film rv d3" role="listitem" data-src="media/film-goose-idea.mp4" data-title="His idea vs. the real game"><div class="thumb"><img src="media/poster-goose-idea.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>1:06</span></div><h3>His idea vs. the real game</h3></button>
+<button class="film rv" role="listitem" data-src="media/film-first-play.mp4" data-title="First time in a new world"><div class="thumb"><img src="media/poster-first-play.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:48</span></div><h3>First time in a new world</h3></button>
+<button class="film rv d1" role="listitem" data-src="media/film-advice.mp4" data-title="Advice for other kids"><div class="thumb"><img src="media/poster-advice.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:25</span></div><h3>Advice for other kids</h3></button>
+<button class="film rv d2" role="listitem" data-src="media/what-is-quackers.mp4" data-title="What is Quackers?"><div class="thumb"><img src="media/what-is-quackers-poster.jpg" width="540" height="960" alt="" loading="lazy" decoding="async"><span class="play"><i><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="#fff"/></svg></i>0:53</span></div><h3>What is Quackers?</h3></button>
+</div>
+</div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Film player">
+<div class="stage">
+<p class="cap" id="lbcap"></p>
+<button class="x" id="lbx" aria-label="Close">&times;</button>
+<video id="lbv" controls playsinline preload="none"></video>
+</div>
+</dialog>
+
+<section id="skills" aria-labelledby="skills-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>03</span><span class="label">Real skills</span></div>
+<div class="title rv d1"><h2 id="skills-h">"The queries are <em>drinking straws."</em></h2></div>
+</div>
+<div class="split">
+<div class="rv">
+<p class="lede">That's how Mitchell explains a database. His game keeps its players in one, and he learned SQL to pull the numbers onto his own stats dashboard.</p>
+<p class="muted" style="margin-top:18px">Nobody planned a lesson on databases. It came from building something he cared about.</p>
+<div class="ctas" style="margin-top:28px"><button class="pill" type="button" data-open="media/learning-sql.mp4" data-title="Learning SQL together">Watch the film <span aria-hidden="true">&rarr;</span></button></div>
+</div>
+<div class="viz rv d1" id="straw" role="img" aria-label="Animation: a SQL query works like a drinking straw, pulling rows from the players table up to Mitchell's dashboard, which shows 8 players."></div>
+</div>
+</div>
+</section>
+
+<section id="program" aria-labelledby="prog-h" style="background:var(--paper-2)">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>04</span><span class="label">The program</span></div>
+<div class="title rv d1"><h2 id="prog-h">One evening, <em>one tiny feature.</em></h2><p class="lede">At a build night, the kid drives and the grown-up co-pilots. Together they go around this loop.</p></div>
+</div>
+<div class="viz rv" id="loop" role="img" aria-label="Animation of the build loop: dream up a character, plan one tiny thing, build it with AI help, test it, fix it, and go around again."></div>
+<div class="offer">
+<article class="rv"><span class="label">In person</span><h3>Family Build Nights</h3><p>Free evenings at libraries and community spaces.</p><ul><li>No coding experience needed</li><li>Bring a laptop or tablet if you have one</li><li>Loaner devices when we can, so no family is left out</li><li>A printed guide to take home</li></ul></article>
+<article class="rv d1"><span class="label">Online, any time</span><h3>The Engine Room</h3><p>Free lessons. Each takes one real feature from Quackers: plan it, build it with AI, check it works.</p><ul><li>A short video with each lesson</li><li>No account or payment</li><li>At home, at your own pace</li></ul><p style="margin-top:18px"><a class="inline" href="/engine-room/">See what&rsquo;s coming &rarr;</a></p></article>
+</div>
+</div>
+</section>
+
+<section class="dark" id="safety" aria-labelledby="safe-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>05</span><span class="label">AI safety</span></div>
+<div class="title rv d1"><h2 id="safe-h">Six rules we teach <em>every family.</em></h2></div>
+</div>
+<ul class="rules">
+<li class="rv">A grown-up is always right there.</li>
+<li class="rv d1">Ask a grown-up before sharing anything personal with an AI.</li>
+<li class="rv d2">Your idea comes first. The AI helps, it doesn't pick.</li>
+<li class="rv">Test everything. AI can be wrong.</li>
+<li class="rv d1">Ask "why does this work?"</li>
+<li class="rv d2">Make your own characters, not ones from other games.</li>
+</ul>
+</div>
+</section>
+
+<section id="vision" aria-labelledby="vis-h">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>06</span><span class="label">The vision</span></div>
+<div class="title rv d1"><h2 id="vis-h">AI as something families <em>create with.</em></h2><p class="lede">It started with one kid and one parent at a kitchen table. We want it to spread, especially to families with no tech background at home.</p></div>
+</div>
+<div class="split rev">
+<div class="rv">
+<p class="label" style="margin-bottom:14px">How we'll know it's working</p>
+<ul class="status">
+<li><span class="tag">Reach</span><span>Families at build nights and lesson views</span></li>
+<li><span class="tag">Projects</span><span>Kids who finish something of their own</span></li>
+<li><span class="tag">Confidence</span><span>Parents and kids who feel ready to build with AI</span></li>
+</ul>
+</div>
+<div class="viz rv d1" id="ripple" role="img" aria-label="Animation: one grown-up and kid pair at the center, with more pairs appearing in widening rings around them."></div>
+</div>
+</div>
+</section>
+
+<section class="progress" id="progress" aria-labelledby="pro-h" style="padding-top:0">
+<div class="wrap">
+<div class="head">
+<div class="idx rv"><span>07</span><span class="label">Where things stand</span></div>
+<div class="title rv d1"><h2 id="pro-h">Built at home. <em>Heading out.</em></h2></div>
+</div>
+<div class="split rev">
+<ol class="status rv">
+<li class="done"><span class="tag">Done</span><span><b>The game</b><span class="d">Live and free at <a class="inline" href="https://quackersgame.com">quackersgame.com</a>: twelve worlds, 100+ ducks</span></span></li>
+<li class="done"><span class="tag">Done</span><span><b>The films</b><span class="d">On Instagram at <a class="inline" href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">@quackersgame</a></span></span></li>
+<li class="done"><span class="tag">Underway</span><span><b>The first lessons</b><span class="d">Written from real build sessions</span></span></li>
+<li><span class="tag">Next</span><span><b>The Engine Room opens</b><span class="d">Free, with a video each</span></span></li>
+<li><span class="tag">Next</span><span><b>First build nights</b><span class="d">With libraries in the Baltimore area</span></span></li>
+</ol>
+<figure class="rv d1"><img src="media/photo-together.jpg" width="1080" height="1350" alt="Mitchell and his dad lean in together over the laptop, a bowl of popcorn on the table" loading="lazy" decoding="async"></figure>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="con-h">
+<div class="wrap">
+<p class="label rv">Get involved</p>
+<h2 id="con-h" class="big rv d1">Build this <em>with us.</em></h2>
+<p class="free rv d2">No fees, no accounts, nothing to buy. The game is free too, with no ads. We're a dad and son from Maryland, doing this as volunteers. We haven't held a build night yet, so for now we're collecting interest: tell us you'd come, and we'll let you know when one is near you.</p>
+<!-- Interest form: sends to a Google Form once assets/interest.js is set up (see README). Until then it opens an email. -->
+<form class="interest rv d2" data-source="build-nights" novalidate>
+<div><label for="f-name-build-nights">Grown-up&rsquo;s first name</label><input id="f-name-build-nights" name="name" type="text" autocomplete="given-name" required></div>
+<div><label for="f-email-build-nights">Email</label><input id="f-email-build-nights" name="email" type="email" autocomplete="email" required></div>
+<div><label for="f-age-build-nights">Kid&rsquo;s age <span>(optional)</span></label><select id="f-age-build-nights" name="kidAge"><option value="">Choose</option><option>Under 8</option><option>8&ndash;10</option><option>11&ndash;13</option><option>14 or older</option><option>More than one kid</option></select></div>
+<div><label for="f-area-build-nights">Closer to <span>(optional)</span></label><select id="f-area-build-nights" name="area"><option value="">Choose</option><option>Baltimore City</option><option>Baltimore County</option><option>Either</option><option>Somewhere else</option></select></div>
+<fieldset class="full"><legend>Tell me about</legend><div class="checks"><label><input type="checkbox" name="interest" value="Build nights" checked> Build nights</label><label><input type="checkbox" name="interest" value="Online lessons"> Online lessons</label></div></fieldset>
+<div class="hp" aria-hidden="true"><label for="f-web-build-nights">Leave this empty</label><input id="f-web-build-nights" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<div class="full actions"><button class="pill solid" type="submit">Count us in <span aria-hidden="true">&rarr;</span></button><p class="form-status" role="status" aria-live="polite"></p></div>
+<p class="full privacy">A grown-up fills this in. We only use it to tell you about build nights and lessons, we never share it, and we don&rsquo;t ask for kids&rsquo; names. Reply any time to be taken off the list.</p>
+</form>
+<!-- PLACEHOLDER (contact email): hello@tandemstudio.org is not confirmed yet. -->
+<p class="label rv d2" style="margin-top:40px">Or write to us</p>
+<a class="mailto rv d2" href="mailto:hello@tandemstudio.org?subject=Family%20Build%20Nights">hello@tandemstudio.org</a>
+<div class="who">
+<div class="rv"><h3>Libraries</h3><p>Host a build night. We bring the plan and guides, you bring the room.</p><a href="mailto:hello@tandemstudio.org?subject=Hosting%20a%20Family%20Build%20Night">Talk about hosting &rarr;</a></div>
+<div class="rv d1"><h3>Families</h3><p>Hear when build nights and lessons are ready.</p><a href="mailto:hello@tandemstudio.org?subject=Count%20us%20in%20for%20Family%20Build%20Nights">Keep me posted &rarr;</a></div>
+<div class="rv d2"><h3>Funders</h3><p>Learn more about the program and where it's headed.</p><a href="mailto:hello@tandemstudio.org?subject=Supporting%20Family%20Build%20Nights">Start a conversation &rarr;</a></div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<span>Family Build Nights, a <a href="/">Tandem Studio</a> program. Free and volunteer-led.</span>
+<nav aria-label="More">
+<a href="/">Tandem Studio</a>
+<a href="/engine-room/">The Engine Room</a>
+<a href="https://quackersgame.com">Play Quackers</a>
+<a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a>
+</nav>
+</div>
+</footer>
+
+<script src="js/d3.v7.9.0.min.js" defer></script>
+<script src="js/story.js" defer></script>
+<script src="/assets/interest.js" defer></script>
+</body>
+</html>
