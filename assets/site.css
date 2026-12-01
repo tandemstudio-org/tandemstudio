@@ -275,3 +275,17 @@ a:hover > .go,a:focus-visible > .go{background:var(--accent);border-color:var(--
 .steps.live.paused li.on::after{transition:none}
 .steps:focus-visible{outline:2px solid var(--accent);outline-offset:8px}
 .loop-note{font-family:var(--mono);font-size:.76rem;color:var(--night-muted);margin-top:18px}
+
+/* Work galleries: swipe, drag or tap a dot. No autoplay. */
+.gal .track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab;outline:none}
+.gal .track::-webkit-scrollbar{display:none}
+.gal .track.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.gal .track:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.gal .slide{flex:0 0 100%;height:100%;margin:0;scroll-snap-align:start}
+.gal .slide img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;pointer-events:none}
+.feature:hover .gal .frame img{transform:none}
+.gal .dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
+.gal .dots button{width:28px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.gal .dots button::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.25;transition:opacity .3s,width .3s var(--ease),border-radius .3s}
+.gal .dots button[aria-current="true"]::before{opacity:.9;width:18px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){.gal .track{scroll-behavior:auto}}
