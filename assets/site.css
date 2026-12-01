@@ -145,8 +145,8 @@ a.pic{text-decoration:none}
 
 /* Together / solo */
 .ways{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--night-line)}
-@media (min-width:800px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.ways > *+*{border-left:1px solid var(--night-line);padding-left:clamp(28px,4vw,56px)}}
-.ways > *{padding:clamp(28px,4vw,48px) clamp(0px,4vw,56px) clamp(28px,4vw,48px) 0}
+.ways > *{padding:clamp(28px,4vw,48px) 0}
+@media (min-width:800px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.ways > *{padding-right:clamp(28px,4vw,56px)}.ways > *+*{border-left:1px solid var(--night-line);padding-left:clamp(28px,4vw,56px);padding-right:0}}
 @media (max-width:799px){.ways > *{border-bottom:1px solid var(--night-line)}}
 .ways .dots{display:flex;align-items:center;gap:8px;height:28px;margin-bottom:22px}
 .ways .dots i{display:block;border-radius:50%}
