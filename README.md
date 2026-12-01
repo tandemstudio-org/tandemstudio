@@ -19,7 +19,7 @@ This repository hosts the studio website, **tandemstudio.org**, through GitHub P
 
 ## Interest form (free, Google Forms)
 
-The sign-up form on `/build-nights/` and `/engine-room/` sends answers to a Google Form, so they land in a Google Sheet you own. It costs nothing. Until it's set up, pressing **Count us in** opens an email with the answers filled in instead.
+The sign-up form on `/build-nights/` and `/engine-room/` sends answers to a Google Form, so they land in a Google Sheet you own. It costs nothing. It never opens an email program. Until it's set up, pressing the button shows a short "sign-ups open soon" note with the contact address.
 
 1. Go to [forms.google.com](https://forms.google.com) and make a new blank form called "Tandem Studio interest".
 2. Add these questions, in this order, with these exact types:
@@ -28,7 +28,6 @@ The sign-up form on `/build-nights/` and `/engine-room/` sends answers to a Goog
    - **Kid's age**: Multiple choice with the options `Under 8`, `8–10`, `11–13`, `14 or older`, `More than one kid`
    - **Closer to**: Multiple choice with `Baltimore City`, `Baltimore County`, `Either`, `Somewhere else`
    - **Tell me about**: Checkboxes with `Build nights`, `Online lessons`
-   - **Page**: Short answer (the site fills this in)
 
    The option text must match exactly, or Google drops the answer.
 3. In **Settings > Responses**, turn **Collect email addresses** off (the form has its own email question) and make sure sign-in is not required.
