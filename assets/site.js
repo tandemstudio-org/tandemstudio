@@ -1,4 +1,4 @@
-/* Tandem Studio: header and reveal-on-scroll (same behavior as the Build Nights page). */
+/* Tandem Studio: header, reveal-on-scroll and nav (same behavior as the Build Nights page). */
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var bar = document.getElementById('top-bar');
@@ -20,4 +20,17 @@
   var tryPlay = function(){ var p = hv.play(); if (p && p.catch) p.catch(function(){}); };
   tryPlay();
   if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting ? tryPlay() : hv.pause(); }); }).observe(hv);
+})();
+/* Nav: underline the section you're reading (on-page links only). */
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function(a){ var el = document.getElementById(a.getAttribute('href').slice(1)); if (el) map[el.id] = a; });
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){
+    var a = map[e.target.id]; if (!a) return;
+    if (e.isIntersecting) { links.forEach(function(l){ l.classList.remove('on'); }); a.classList.add('on'); }
+    else a.classList.remove('on');
+  }); }, {rootMargin:'-40% 0px -55% 0px'});
+  Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
 })();

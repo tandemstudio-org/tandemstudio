@@ -28,12 +28,13 @@
 
 <header class="top" id="top-bar">
 <div class="wrap">
-<a class="brand" href="/" aria-label="Tandem Studio home"><img class="m-light" src="/brand/pair-mark-ink.svg" width="37" height="28" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="37" height="28" alt=""><b>Tandem <em>Studio</em></b></a>
-<nav class="nav" aria-label="Main">
-<a href="/#quackers">Quackers<sup>01</sup></a>
-<a href="/engine-room/" aria-current="page">The Engine Room<sup>02</sup></a>
-<a href="/build-nights/">Build Nights<sup>03</sup></a>
-<a href="/#about">About<sup>04</sup></a>
+<a class="brand" href="#top"><img class="m-light" src="/brand/pair-mark-ink.svg" width="37" height="28" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="37" height="28" alt=""><b>The Engine <em>Room</em></b></a>
+<nav class="nav" aria-label="On this page">
+<a href="/">Tandem Studio</a>
+<a href="#what">What&rsquo;s inside</a>
+<a href="#loop">The loop</a>
+<a href="#notify">Save a seat</a>
+<a href="/build-nights/">Build Nights</a>
 </nav>
 <a class="btn" href="#notify">Tell me when</a>
 </div>
@@ -47,7 +48,7 @@
 <div class="copy">
 <div class="head">
 <p class="meta eyebrow rv"><span>The Engine Room</span><span>by Tandem Studio</span><span>Coming soon</span></p>
-<h1 id="h1" class="display rv"><span class="ln"><span>Learn to build</span></span><span class="ln"><span>with AI, one real</span></span><span class="ln"><span><em>feature</em> at a time.</span></span></h1>
+<h1 id="h1" class="display rv"><span class="ln"><span>Learn to build</span></span><span class="ln"><span>with AI, one real</span></span><span class="ln"><span><em class="accent">feature</em> at a time.</span></span></h1>
 </div>
 <p class="lede rv d1">Short online lessons on building with AI. Each one takes a real feature from Quackers and walks you through it: plan it, build it with AI, check it works.</p>
 <p class="muted rv d1">The lessons aren&rsquo;t out yet. Tanner is writing them now, drawing on what he&rsquo;s learned building games and apps alongside his kids.</p>
@@ -55,7 +56,7 @@
 </div>
 <figure class="rv d1">
 <div class="frame"><img src="/build-nights/media/learning-sql-poster.jpg" style="object-position:center 8%" width="540" height="960" alt="A SQL query on screen during a real build session"></div>
-<figcaption><span>Learning SQL for a real stats dashboard</span><span>A real build session</span></figcaption>
+<figcaption><span class="rec">A real build session</span><span>Learning SQL for a real stats dashboard</span></figcaption>
 </figure>
 </div>
 </div>
@@ -111,11 +112,11 @@
 </div>
 <div class="signup">
 <div class="intro rv"><p class="lede">Leave an email and we&rsquo;ll write when the first lessons are ready. That&rsquo;s all we&rsquo;ll use it for.</p><p class="muted" style="margin-top:24px">Or write to us at<br><!-- PLACEHOLDER (contact email): hello@tandemstudio.org is not confirmed yet. --><a class="inline" href="mailto:hello@tandemstudio.org?subject=The%20Engine%20Room">hello@tandemstudio.org</a></p></div>
-<!-- Interest form: sends to a Google Form once assets/interest.js is set up (see README). Until then it opens an email. -->
+<!-- Interest form: sends to a Google Form once assets/interest.js is set up (see README). Until then the button shows a "sign-ups open soon" note. It never opens an email program. -->
 <form class="interest rv d1" data-source="engine-room" novalidate>
 <div><label for="f-name-engine-room">Grown-up&rsquo;s first name</label><input id="f-name-engine-room" name="name" type="text" autocomplete="given-name" required></div>
 <div><label for="f-email-engine-room">Email</label><input id="f-email-engine-room" name="email" type="email" autocomplete="email" required></div>
-<div><label for="f-age-engine-room">Kid&rsquo;s age <span>(optional)</span></label><select id="f-age-engine-room" name="kidAge"><option value="">Choose</option><option>Under 8</option><option>8&ndash;10</option><option>11&ndash;13</option><option>14 or older</option><option>More than one kid</option></select></div>
+<div><label for="f-age-engine-room">Kid&rsquo;s age <span>(optional)</span></label><select id="f-age-engine-room" name="kidAge"><option value="">Choose</option><option>Under 8</option><option value="8 - 10">8&ndash;10</option><option value="11 - 13">11&ndash;13</option><option>14 or older</option><option value="More than one child">More than one kid</option></select></div>
 <div><label for="f-area-engine-room">Closer to <span>(optional)</span></label><select id="f-area-engine-room" name="area"><option value="">Choose</option><option>Baltimore City</option><option>Baltimore County</option><option>Either</option><option>Somewhere else</option></select></div>
 <fieldset class="full"><legend>Tell me about</legend><div class="checks"><label><input type="checkbox" name="interest" value="Build nights"> Build nights</label><label><input type="checkbox" name="interest" value="Online lessons" checked> Online lessons</label></div></fieldset>
 <div class="hp" aria-hidden="true"><label for="f-web-engine-room">Leave this empty</label><input id="f-web-engine-room" name="website" type="text" tabindex="-1" autocomplete="off"></div>
@@ -132,7 +133,7 @@
 <div class="wrap">
 <div class="grid">
 <div class="lock"><img src="/brand/tandem-studio-horizontal-cream-for-dark.png" width="206" height="40" alt="Tandem Studio"><p>A family studio from the Baltimore area. It started at a kitchen table. Now we&rsquo;re pulling up more chairs.</p></div>
-<div class="col"><h4>Work</h4><ul><li><a href="https://quackersgame.com">Quackers</a></li><li><a href="/#sparkle-palace">Sparkle Palace</a></li><li><a href="/engine-room/">The Engine Room</a></li><li><a href="/build-nights/">Family Build Nights</a></li></ul></div>
+<div class="col"><h4>Work</h4><ul><li><a href="https://quackersgame.com">Quackers</a></li><li><a href="https://violet.tandemstudio.org">Sparkle Palace</a></li><li><a href="https://keith.tandemstudio.org">Keith&rsquo;s Apps</a></li><li><a href="https://parnoir.club">Par Noir</a></li><li><a href="/engine-room/">The Engine Room</a></li><li><a href="/build-nights/">Family Build Nights</a></li></ul></div>
 <div class="col"><h4>Studio</h4><ul><li><a href="/#about">About</a></li><li><a href="/#how">How we work</a></li><li><a href="/#contact">Contact</a></li></ul></div>
 <div class="col"><h4>Follow</h4><ul><li><a href="https://www.instagram.com/quackersgame/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.tiktok.com/@quackersgame" target="_blank" rel="noopener noreferrer">TikTok</a></li></ul></div>
 </div>

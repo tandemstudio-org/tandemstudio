@@ -233,7 +233,7 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 
 <header class="top" id="top-bar">
 <div class="wrap">
-<a class="mark" href="#top"><img class="m-light" src="/brand/pair-mark-ink.svg" width="34" height="26" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="34" height="26" alt=""><span><b>Family Build Nights</b><small>a Tandem Studio program</small></span></a>
+<a class="mark" href="#top"><img class="m-light" src="/brand/pair-mark-ink.svg" width="34" height="26" alt=""><img class="m-dark" src="/brand/pair-mark-cream-for-dark.svg" width="34" height="26" alt=""><b>Family Build Nights</b></a>
 <nav class="nav" aria-label="On this page">
 <a href="/">Tandem Studio</a>
 <a href="#story">Story</a>
@@ -413,11 +413,11 @@ dialog.lb::backdrop{background:rgba(8,8,7,.92)}
 <p class="label rv">Get involved</p>
 <h2 id="con-h" class="big rv d1">Build this <em>with us.</em></h2>
 <p class="free rv d2">No fees, no accounts, nothing to buy. The game is free too, with no ads. We're a dad and his kids from Maryland, doing this as volunteers. We haven't held a build night yet, so for now we're collecting interest: tell us you'd come, and we'll let you know when one is near you.</p>
-<!-- Interest form: sends to a Google Form once assets/interest.js is set up (see README). Until then it opens an email. -->
+<!-- Interest form: sends to a Google Form once assets/interest.js is set up (see README). Until then the button shows a "sign-ups open soon" note. It never opens an email program. -->
 <form class="interest rv d2" data-source="build-nights" novalidate>
 <div><label for="f-name-build-nights">Grown-up&rsquo;s first name</label><input id="f-name-build-nights" name="name" type="text" autocomplete="given-name" required></div>
 <div><label for="f-email-build-nights">Email</label><input id="f-email-build-nights" name="email" type="email" autocomplete="email" required></div>
-<div><label for="f-age-build-nights">Kid&rsquo;s age <span>(optional)</span></label><select id="f-age-build-nights" name="kidAge"><option value="">Choose</option><option>Under 8</option><option>8&ndash;10</option><option>11&ndash;13</option><option>14 or older</option><option>More than one kid</option></select></div>
+<div><label for="f-age-build-nights">Kid&rsquo;s age <span>(optional)</span></label><select id="f-age-build-nights" name="kidAge"><option value="">Choose</option><option>Under 8</option><option value="8 - 10">8&ndash;10</option><option value="11 - 13">11&ndash;13</option><option>14 or older</option><option value="More than one child">More than one kid</option></select></div>
 <div><label for="f-area-build-nights">Closer to <span>(optional)</span></label><select id="f-area-build-nights" name="area"><option value="">Choose</option><option>Baltimore City</option><option>Baltimore County</option><option>Either</option><option>Somewhere else</option></select></div>
 <fieldset class="full"><legend>Tell me about</legend><div class="checks"><label><input type="checkbox" name="interest" value="Build nights" checked> Build nights</label><label><input type="checkbox" name="interest" value="Online lessons"> Online lessons</label></div></fieldset>
 <div class="hp" aria-hidden="true"><label for="f-web-build-nights">Leave this empty</label><input id="f-web-build-nights" name="website" type="text" tabindex="-1" autocomplete="off"></div>
