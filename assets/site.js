@@ -34,3 +34,20 @@
   }); }, {rootMargin:'-40% 0px -55% 0px'});
   Object.keys(map).forEach(function(id){ io.observe(document.getElementById(id)); });
 })();
+/* Stepped diagram: light each step in turn, pause on hover or focus. */
+(function(){
+  var ol = document.querySelector('.steps[data-play]');
+  if (!ol || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var items = ol.querySelectorAll('li'), i = -1, timer = null, paused = false, STEP = 2600;
+  var note = document.querySelector('[data-play-note]'); if (note) note.hidden = false;
+  ol.classList.add('live'); ol.style.setProperty('--step', STEP + 'ms');
+  function next(){ if (paused) return; items.forEach(function(li){ li.classList.remove('on'); }); i = (i + 1) % items.length; void items[i].offsetWidth; items[i].classList.add('on'); }
+  function start(){ if (!timer) { next(); timer = setInterval(next, STEP); } }
+  function stop(){ clearInterval(timer); timer = null; }
+  function pause(){ paused = true; ol.classList.add('paused'); }
+  function resume(){ paused = false; ol.classList.remove('paused'); }
+  ol.addEventListener('mouseenter', pause); ol.addEventListener('mouseleave', resume);
+  ol.addEventListener('focusin', pause); ol.addEventListener('focusout', resume);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting ? start() : stop(); }); }, {threshold:.3}).observe(ol);
+  else start();
+})();
