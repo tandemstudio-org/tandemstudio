@@ -58,13 +58,14 @@ p:last-child{margin-bottom:0}
 @media (max-width:960px){.nav{display:none}.top .btn{margin-left:auto}}
 
 /* Hero */
-.hero{padding:clamp(128px,16vw,176px) 0 clamp(56px,7vw,96px)}
+.hero{padding:clamp(108px,9vw,128px) 0 clamp(56px,7vw,96px)}
 .hero .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:clamp(28px,4vw,48px)}
 .hero .meta span{display:flex;align-items:center;gap:10px}
 .hero .meta span:first-child::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
 .display{font-size:clamp(3.4rem,8.2vw,8.6rem);line-height:.9;letter-spacing:-.035em}
 .display em{letter-spacing:-.02em}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:end}
+.display.sm{font-size:clamp(2.5rem,4.6vw,5rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:start}
 @media (min-width:980px){.hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}.hero-grid .copy{grid-column:1/8}.hero-grid figure{grid-column:9/13}}
 .hero-grid .copy{display:flex;flex-direction:column;gap:28px}
 .hero-grid .head{margin-bottom:clamp(8px,2vw,24px)}
@@ -75,6 +76,7 @@ p:last-child{margin-bottom:0}
 figure{margin:0}
 figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px;font-size:.78rem;color:var(--muted)}
 .hero-grid .frame{aspect-ratio:4/5}
+@media (min-width:980px){.hero-grid figure{margin-top:6px}}
 
 /* Ticker */
 .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0}

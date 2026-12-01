@@ -278,7 +278,7 @@
     });
     var home = svg.append('g');
     pair(home, c, c, -0.6, 1.9);
-    home.append('text').attr('x',c).attr('y',c+46).attr('text-anchor','middle').attr('class','serif').style('font-size','20px').style('fill','var(--ink)').text('Our kitchen table');
+    home.append('text').attr('x',c).attr('y',c+46).attr('text-anchor','middle').attr('class','serif').style('font-size','20px').style('fill','var(--ink)').text('Our dining table');
     // legend
     var lg = svg.append('g').attr('transform','translate(8,'+(S-10)+')');
     lg.append('circle').attr('cx',6).attr('cy',-5).attr('r',6).style('fill','var(--ink)');
