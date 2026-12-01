@@ -228,9 +228,8 @@ a.pic{text-decoration:none}
 .js .display .ln:nth-child(3) > span{transition-delay:.16s}
 @media (prefers-reduced-motion: reduce){.js .rv{opacity:1;transform:none;transition:none}.js .display .ln > span{transform:none;transition:none}}
 
-/* Borrowed from Family Build Nights: page subtitle under the brand, a drawn
+/* Borrowed from Family Build Nights: a drawn
    accent underline in the headline, a "recording" dot, and round arrow rows. */
-.brand small{display:block;font-family:var(--sans);font-size:.68rem;letter-spacing:.04em;color:var(--muted);margin-top:2px}
 .nav a.on{color:var(--ink)}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
