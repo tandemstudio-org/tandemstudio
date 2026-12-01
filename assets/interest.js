@@ -7,15 +7,15 @@
   "sign-ups open soon" note instead.
 */
 (function () {
-  // ===== PLACEHOLDERS: fill these in from your Google Form (see README) =====
+  // ===== Google Form "Tandem Studio interest list" (owned by tandemstudio.org@gmail.com) =====
   var CONFIG = {
-    FORM_ID: 'PASTE_FORM_ID_HERE',            // the long id between /d/e/ and /viewform
+    FORM_ID: '1FAIpQLSeSWMLpMlCvARURtx5Q8ZcIN4zDV29GnLhC3FXO6t8coXpYew',            // the long id between /d/e/ and /viewform
     FIELDS: {
-      name: 'entry.PASTE_NAME_ID',            // Grown-up's first name
-      email: 'entry.PASTE_EMAIL_ID',          // Email
-      kidAge: 'entry.PASTE_KID_AGE_ID',       // Kid's age (optional)
-      area: 'entry.PASTE_AREA_ID',            // Baltimore City or County (optional)
-      interest: 'entry.PASTE_INTEREST_ID'     // Tell me about (checkboxes)
+      name: 'entry.528865384',            // Grown-up's first name
+      email: 'entry.1230766019',          // Email
+      kidAge: 'entry.1925171313',       // Kid's age (optional)
+      area: 'entry.851785464',            // Baltimore City or County (optional)
+      interest: 'entry.522336534'     // Tell me about (checkboxes)
     },
     CONTACT_EMAIL: 'hello@tandemstudio.org'
   };
