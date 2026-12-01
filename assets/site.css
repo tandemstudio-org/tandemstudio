@@ -64,7 +64,7 @@ p:last-child{margin-bottom:0}
 .hero .meta span:first-child::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
 .display{font-size:clamp(3.4rem,8.2vw,8.6rem);line-height:.9;letter-spacing:-.035em}
 .display em{letter-spacing:-.02em}
-.display.sm{font-size:clamp(3rem,5.9vw,6.4rem)}
+.display.sm{font-size:clamp(2.5rem,4.6vw,5rem)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:start}
 @media (min-width:980px){.hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}.hero-grid .copy{grid-column:1/8}.hero-grid figure{grid-column:9/13}}
 .hero-grid .copy{display:flex;flex-direction:column;gap:28px}
