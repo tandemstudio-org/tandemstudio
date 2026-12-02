@@ -68,7 +68,7 @@
       {t:'A bag of rubber ducks', s:'Party favors at home'},
       {t:"Mitchell's idea", s:'A game about hidden ducks'},
       {t:'Built together', s:'Dad, Mitchell and AI'},
-      {t:'A real game', s:'Thirteen worlds, live and free'},
+      {t:'A real game', s:'Fifteen worlds, live and free'},
       {t:'Every family', s:'Free lessons and build nights', next:true}
     ];
     var built = false;
